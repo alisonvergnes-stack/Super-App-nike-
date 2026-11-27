@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0b">
+  <meta name="description" content="Súper App Nike: un prototipo académico interactivo para entrenar, descubrir productos y conectar con la comunidad.">
+  <title>Súper App Nike | Entrena tu siguiente versión</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <svg class="svg-defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-scan" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3m13-5h3a2 2 0 0 1 2 2v3M3 16v3a2 2 0 0 0 2 2h3m13-5v3a2 2 0 0 1-2 2h-3M7 14c2 1 4 1 6 0l4-3-2-2-3 1-4-2-2 1 2 2-1 3Z"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 2 1.8 6.2L20 10l-6.2 1.8L12 18l-1.8-6.2L4 10l6.2-1.8L12 2Zm7 14 .7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7L19 16Z"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M3 9v6m4-10v14m4-17v20m4-14v8m4-11v14m3-9v4"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M7 3h10v7a5 5 0 0 1-10 0V3ZM7 5H3v2a5 5 0 0 0 5 5m9-7h4v2a5 5 0 0 1-5 5m-4 3v5m-4 0h8"/></symbol>
+    <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2H3Zm13-14a3 3 0 0 1 0 6m2 2a5 5 0 0 1 3 4v2h-3"/></symbol>
+    <symbol id="i-bag" viewBox="0 0 24 24"><path d="M4 8h16l-1 13H5L4 8Zm4 0V6a4 4 0 0 1 8 0v2"/></symbol>
+    <symbol id="i-bot" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="14" rx="4"/><path d="M12 3v4m-3 7h.01M15 14h.01M8 18c2 1 6 1 8 0"/></symbol>
+    <symbol id="i-run" viewBox="0 0 24 24"><circle cx="15" cy="4" r="2"/><path d="m13 8-3 4-4 1m4-1 5 2 2 5m-4-11 5 2 3-1M9 16l-2 5m3-9-2-3-4 1"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M2 4h2l2.5 11H19l2-8H5m3 12h.01M18 19h.01"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 5.5a5 5 0 0 0-7.1 0L12 7.2l-1.7-1.7a5 5 0 0 0-7.1 7.1L12 21l8.8-8.4a5 5 0 0 0 0-7.1Z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#inicio" aria-label="Nike Súper App, ir al inicio">
+        <span class="brand-name">NIKE<span class="brand-mark">.</span></span>
+        <span class="brand-divider"></span>
+        <span class="brand-sub">SÚPER<br>APP</span>
+      </a>
+      <button class="menu-toggle icon-button" id="menuToggle" type="button" aria-label="Abrir menú" aria-controls="mainNav" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" id="mainNav" aria-label="Navegación principal">
+        <a href="#experiencia">Experiencia</a>
+        <a href="#entrena">Entrena</a>
+        <a href="#tienda">Tienda</a>
+        <a href="#retos">Retos</a>
+        <a href="#comunidad">Comunidad</a>
+      </nav>
+      <div class="header-actions">
+        <button class="cart-trigger icon-button" id="cartTrigger" type="button" aria-label="Abrir carrito">
+          <svg class="icon"><use href="#i-bag"></use></svg><span class="cart-badge" id="cartCount">0</span>
+        </button>
+        <button class="button button-outline header-chat" type="button" data-chat-open>Habla con Nike AI</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="heroTitle">
+      <div class="hero-photo hero-photo-left" aria-hidden="true"></div>
+      <div class="hero-photo hero-photo-right" aria-hidden="true"></div>
+      <div class="shell hero-inner">
+        <div class="eyebrow"><span class="live-dot"></span> EL FUTURO DEL MOVIMIENTO <span class="eyebrow-rule"></span> CONCEPTO ACADÉMICO</div>
+        <h1 id="heroTitle">TODO TU JUEGO.<br><em>EN UNA SOLA APP.</em></h1>
+        <p class="hero-intro">Entrena, descubre lo que necesitas y conecta con quienes se mueven como tú. Tu siguiente versión empieza aquí.</p>
+        <div class="hero-stage" aria-label="Vista general de la Súper App Nike y sus funciones">
+          <div class="feature-stack feature-stack-left">
+            <a class="feature-tile" href="#realidad"><span class="feature-icon"><svg class="icon"><use href="#i-scan"></use></svg></span><span><strong>Realidad<br>Aumentada</strong><small>Prueba virtual</small></span></a>
+            <a class="feature-tile" href="#entrena"><span class="feature-icon"><svg class="icon"><use href="#i-spark"></use></svg></span><span><strong>IA<br>Personalizada</strong><small>Un plan para ti</small></span></a>
+            <a class="feature-tile" href="#musica"><span class="feature-icon"><svg class="icon"><use href="#i-sound"></use></svg></span><span><strong>Spotify<br>Integrado</strong><small>Encuentra tu ritmo</small></span></a>
+          </div>
+
+          <div class="phone-wrap">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="phone" aria-label="Vista previa interactiva de la aplicación móvil">
+              <div class="phone-speaker"></div>
+              <div class="phone-screen">
+                <div class="phone-status"><span>9:41</span><span>●●● &nbsp;◕ &nbsp;▰</span></div>
+                <div class="phone-head"><span class="phone-logo">NIKE<span>.</span></span><span class="phone-avatar">N</span></div>
+                <div class="phone-greeting"><small>JUEVES · MODO ACTIVO</small><h2 id="phoneHeading">HAZ QUE<br>CUENTE HOY.</h2><span id="phoneSubheading">Tu experiencia comienza ahora.</span></div>
+                <div class="phone-visual" id="phoneVisual">
+                  <span class="phone-visual-tag"><svg class="icon"><use href="#i-scan"></use></svg> NIKE AR</span>
+                  <img src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=650&q=85" alt="Tenis Nike blanco con detalles naranjas" loading="eager">
+                  <span class="scan-corner scan-tl"></span><span class="scan-corner scan-tr"></span><span class="scan-corner scan-bl"></span><span class="scan-corner scan-br"></span>
+                  <span class="phone-visual-caption">DESCUBRE TU PRÓXIMO PAR</span>
+                </div>
+                <div class="phone-section-title">TU ACTIVIDAD <span>EN VIVO <span class="neon-dot">●</span></span></div>
+                <div class="phone-stats">
+                  <div><svg class="icon"><use href="#i-run"></use></svg><b>8,420</b><small>pasos</small></div>
+                  <div><svg class="icon"><use href="#i-spark"></use></svg><b>6.40</b><small>kilómetros</small></div>
+                  <div><svg class="icon"><use href="#i-heart"></use></svg><b>142</b><small>ppm</small></div>
+                </div>
+                <div class="phone-music"><span class="music-disc">♫</span><span><strong>RUN MODE</strong><small>Tu ritmo, tu momento</small></span><span class="phone-bars">▂▅▃▆▃▇</span></div>
+                <div class="phone-tabs">
+                  <button type="button" class="active" data-phone-tab="inicio" aria-label="Vista Inicio" aria-pressed="true"><svg class="icon"><use href="#i-spark"></use></svg><span>Inicio</span></button>
+                  <button type="button" data-phone-tab="entrena" aria-label="Vista Entrena" aria-pressed="false"><svg class="icon"><use href="#i-run"></use></svg><span>Entrena</span></button>
+                  <button type="button" data-phone-tab="tienda" aria-label="Vista Tienda" aria-pressed="false"><svg class="icon"><use href="#i-bag"></use></svg><span>Tienda</span></button>
+                  <button type="button" data-phone-tab="retos" aria-label="Vista Retos" aria-pressed="false"><svg class="icon"><use href="#i-trophy"></use></svg><span>Retos</span></button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="feature-stack feature-stack-right">
+            <a class="feature-tile" href="#retos"><span class="feature-icon"><svg class="icon"><use href="#i-trophy"></use></svg></span><span><strong>Retos<br>Deportivos</strong><small>Compite contigo</small></span></a>
+            <a class="feature-tile" href="#comunidad"><span class="feature-icon"><svg class="icon"><use href="#i-people"></use></svg></span><span><strong>Comunidad<br>Digital</strong><small>Crece en equipo</small></span></a>
+            <a class="feature-tile" href="#tienda"><span class="feature-icon"><svg class="icon"><use href="#i-bag"></use></svg></span><span><strong>Compras<br>Inteligentes</strong><small>Encuentra tu par</small></span></a>
+          </div>
+        </div>
+        <div class="hero-bottom">
+          <div class="hero-actions"><a class="button button-neon" href="#experiencia">EXPLORAR LA EXPERIENCIA</a><a class="button button-ghost" href="#tienda">VER CALZADO</a></div>
+          <span class="hero-caption">ENTRENA / DESCUBRE / CONECTA</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-band" id="experiencia" aria-label="Estadísticas de ejemplo">
+      <div class="shell stats-band-inner">
+        <div><span class="stat-symbol">↗</span><strong>8,420</strong><span>PASOS DE HOY</span></div>
+        <div><span class="stat-symbol">◎</span><strong>6.40 <i>KM</i></strong><span>DISTANCIA</span></div>
+        <div><span class="stat-symbol">◷</span><strong>05:12</strong><span>RITMO / KM</span></div>
+        <p>Un solo lugar.<br><b>Todo tu potencial.</b><small>Datos ilustrativos de la demo.</small></p>
+      </div>
+    </section>
+
+    <section class="section ai-section" id="entrena" aria-labelledby="aiTitle">
+      <div class="shell two-column">
+        <div class="section-copy"><p class="section-kicker">INTELIGENCIA A TU RITMO</p><h2 id="aiTitle">UN PLAN TAN<br>ÚNICO COMO <em>TÚ.</em></h2><p>Elige tu objetivo y recibe una recomendación de entrenamiento y calzado. Dale dirección a cada sesión.</p>
+          <form class="recommender card-dark" id="recommendForm">
+            <label for="goalSelect">¿CUÁL ES TU OBJETIVO?</label>
+            <select id="goalSelect" name="goal"><option value="running">Correr más lejos</option><option value="fuerza">Ganar fuerza</option><option value="movimiento">Moverme más cada día</option></select>
+            <div class="form-row"><div><label for="levelSelect">TU NIVEL</label><select id="levelSelect" name="level"><option value="inicio">Estoy comenzando</option><option value="medio">Intermedio</option><option value="alto">Avanzado</option></select></div><div><label for="minutesSelect">TIEMPO DISPONIBLE</label><select id="minutesSelect" name="minutes"><option value="15">15 minutos</option><option value="30" selected>30 minutos</option><option value="45">45 minutos</option></select></div></div>
+            <button class="button button-neon button-wide" type="submit">CREAR MI PLAN</button>
+          </form>
+          <div class="recommend-result" id="recommendResult" hidden aria-live="polite"></div>
+        </div>
+        <div class="editorial-photo editorial-photo-training"><img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e?w=1100&q=85" alt="Atleta entrenando con cuerdas en un espacio urbano" loading="lazy"><div class="editorial-overlay"><span>NIKE TRAINING / DEMO</span><b>MOVE WITH<br>PURPOSE.</b></div><div class="glass-callout"><svg class="icon"><use href="#i-spark"></use></svg><span>RECOMENDACIONES<br>QUE SE ADAPTAN A TI</span></div></div>
+      </div>
+    </section>
+
+    <section class="section ar-section" id="realidad" aria-labelledby="arTitle">
+      <div class="shell"><div class="section-heading"><div><p class="section-kicker">PRUÉBALO EN OTRA DIMENSIÓN</p><h2 id="arTitle">TU PRÓXIMO PAR,<br><em>DESDE TODOS LOS ÁNGULOS.</em></h2></div><p>Explora colores y tallas en una vista interactiva que representa la experiencia de realidad aumentada.</p></div>
+        <div class="ar-layout">
+          <div class="ar-viewer" id="arViewer"><span class="viewer-label"><svg class="icon"><use href="#i-scan"></use></svg> AR VIEW / SIMULACIÓN</span><div class="viewer-grid"></div><div class="viewer-target"></div><img id="arShoe" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1000&q=90" alt="Vista interactiva de tenis Nike rojo" loading="lazy"><span class="viewer-hint" id="viewerHint">ACTIVA LA VISTA PARA ESCANEAR</span></div>
+          <div class="ar-controls card-dark"><span class="mini-label">NIKE EXPERIENCE LAB</span><h3>PRUÉBATE<br>EL FUTURO.</h3><p>Cambia el modelo, ajusta el ángulo y simula la interfaz de una prueba virtual.</p><div class="control-group"><span>MODELO</span><div class="option-list" role="group" aria-label="Selecciona un modelo"><button type="button" class="option active" data-ar-model="pulse" aria-pressed="true">AIR PULSE</button><button type="button" class="option" data-ar-model="velocity" aria-pressed="false">VELOCITY</button></div></div><div class="control-group"><label for="arAngle">ÁNGULO <span id="angleValue">0°</span></label><input id="arAngle" type="range" min="-20" max="20" value="0"></div><div class="control-group"><label for="arSize">TALLA REFERENCIAL</label><select id="arSize"><option>MX 25</option><option>MX 26</option><option selected>MX 27</option><option>MX 28</option><option>MX 29</option></select></div><button class="button button-neon button-wide" id="arToggle" type="button" aria-pressed="false">ACTIVAR VISTA AR</button><small>Vista conceptual. No utiliza cámara ni mide la talla real del pie.</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section shop-section" id="tienda" aria-labelledby="shopTitle"><div class="shell">
+      <div class="section-heading"><div><p class="section-kicker">EQUÍPATE PARA LO QUE SIGUE</p><h2 id="shopTitle">ENCUENTRA TU<br><em>PRÓXIMO IMPULSO.</em></h2></div><p>Un catálogo de concepto que conecta cada producto con tu manera de moverte. Precios ilustrativos para esta presentación.</p></div>
+      <div class="catalog-toolbar"><div class="filters" role="group" aria-label="Filtrar productos"><button type="button" class="filter active" data-filter="todos" aria-pressed="true">Todos</button><button type="button" class="filter" data-filter="running" aria-pressed="false">Running</button><button type="button" class="filter" data-filter="training" aria-pressed="false">Training</button><button type="button" class="filter" data-filter="lifestyle" aria-pressed="false">Lifestyle</button></div><span>SELECCIÓN CURADA / DEMO</span></div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+    </div></section>
+
+    <section class="section pulse-section" id="musica" aria-labelledby="musicTitle"><div class="shell pulse-layout">
+      <div class="pulse-photo"><img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?w=1200&q=85" alt="Grupo de atletas corriendo al amanecer" loading="lazy"><div class="pulse-photo-caption">FIND YOUR<br><em>RHYTHM.</em></div></div>
+      <div class="pulse-content"><p class="section-kicker">MÚSICA QUE TE MUEVE</p><h2 id="musicTitle">TU RITMO.<br><em>TU PLAYLIST.</em></h2><p>Elige el ambiente para tu sesión. Explora la selección de la demo y continúa en Spotify para escuchar música real.</p>
+        <div class="playlist-list" role="group" aria-label="Selecciona una playlist"><button type="button" class="playlist active" data-playlist="run" aria-pressed="true"><span class="playlist-cover run-cover">RUN</span><span><b>RUN MODE</b><small>Ritmo para salir a correr</small></span><span class="playlist-bars">▂▅▇▅</span></button><button type="button" class="playlist" data-playlist="power" aria-pressed="false"><span class="playlist-cover power-cover">PWR</span><span><b>POWER SET</b><small>Energía para cada repetición</small></span><span class="playlist-bars">▂▅▇▅</span></button><button type="button" class="playlist" data-playlist="focus" aria-pressed="false"><span class="playlist-cover focus-cover">FLOW</span><span><b>FOCUS FLOW</b><small>Encuentra tu concentración</small></span><span class="playlist-bars">▂▅▇▅</span></button></div>
+        <div class="now-playing"><span class="music-disc">♫</span><span><small>SELECCIÓN ACTUAL</small><b id="playlistNow">RUN MODE</b></span><a id="spotifyLink" class="button button-outline" href="https://open.spotify.com/search/running" target="_blank" rel="noopener noreferrer">ABRIR EN SPOTIFY</a></div>
+      </div>
+    </div></section>
+
+    <section class="section challenges-section" id="retos" aria-labelledby="challengeTitle"><div class="shell">
+      <div class="section-heading"><div><p class="section-kicker">TU ÚNICO RIVAL ERES TÚ</p><h2 id="challengeTitle">ELIGE TU<br><em>SIGUIENTE RETO.</em></h2></div><p>Únete a un reto y registra avances en esta demo. Tu progreso se guarda en este navegador.</p></div>
+      <div class="challenge-grid" id="challengeGrid"></div>
+    </div></section>
+
+    <section class="section community-section" id="comunidad" aria-labelledby="communityTitle"><div class="shell community-layout">
+      <div><p class="section-kicker">NADIE AVANZA SOLO</p><h2 id="communityTitle">JUNTOS,<br><em>MÁS LEJOS.</em></h2><p>Comparte tu próximo paso, celebra a otros y encuentra motivación en cada historia. Las publicaciones quedan guardadas solo en este dispositivo.</p><div class="community-image"><img src="https://images.unsplash.com/photo-1538805060514-97d9cc17730c?w=900&q=85" alt="Atleta subiendo escaleras durante un entrenamiento" loading="lazy"><span>THE MOVEMENT IS YOURS.</span></div></div>
+      <div class="community-feed card-dark"><div class="feed-head"><b>MURO DE LA COMUNIDAD</b><span class="feed-indicator">● DEMO LOCAL</span></div><form id="postForm" class="post-form"><label for="postText">Comparte tu logro de hoy</label><textarea id="postText" rows="2" maxlength="180" placeholder="Hoy entrené 20 minutos y me sentí increíble..." required></textarea><div><span id="postRemaining">180 caracteres disponibles</span><button class="button button-neon" type="submit">PUBLICAR</button></div></form><div id="feedList" class="feed-list" aria-live="polite"></div></div>
+    </div></section>
+  </main>
+
+  <footer class="site-footer"><div class="shell footer-inner"><div><span class="brand-name">NIKE<span class="brand-mark">.</span></span><p>ENTRENA TU SIGUIENTE VERSIÓN.</p></div><p>Prototipo académico independiente. Nike y Spotify son marcas de sus respectivos titulares. Las fotos provienen de <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Unsplash</a>. Productos, precios, métricas y funciones conectadas son ilustrativos.</p><a href="#inicio" class="footer-top">VOLVER ARRIBA ↑</a></div></footer>
+
+  <button id="chatLauncher" class="chat-launcher" type="button" aria-label="Abrir Chatbot Inteligente Nike" aria-expanded="false" aria-controls="chatPanel"><svg class="icon"><use href="#i-bot"></use></svg><span>NIKE AI</span></button>
+  <section class="chat-panel" id="chatPanel" role="dialog" aria-label="Chatbot Inteligente Nike, demostración" aria-modal="false" hidden>
+    <div class="chat-header"><div class="bot-avatar"><svg class="icon"><use href="#i-bot"></use></svg></div><div><strong>NIKE AI</strong><small>ASISTENTE DEMO · EN LÍNEA</small></div><button id="chatClose" class="icon-button chat-close" type="button" aria-label="Cerrar chat">×</button></div>
+    <div class="chat-messages" id="chatMessages" aria-live="polite"></div>
+    <div class="chat-chips" id="chatChips"><button type="button" data-prompt="Recomiéndame tenis para correr">Tenis para correr</button><button type="button" data-prompt="Quiero un entrenamiento de fuerza">Entrenamiento</button><button type="button" data-prompt="¿Cómo funcionan los pedidos?">Pedidos</button><button type="button" data-prompt="Sugiere una playlist de Spotify">Spotify</button><button type="button" data-prompt="¿Qué reto puedo hacer?">Retos</button></div>
+    <form id="chatForm" class="chat-form"><label class="sr-only" for="chatInput">Escribe tu mensaje</label><input id="chatInput" maxlength="300" autocomplete="off" placeholder="Escribe tu pregunta..." required><button class="chat-send" type="submit" aria-label="Enviar mensaje">➤</button></form>
+    <div class="chat-footnote">Respuestas automáticas de una simulación académica.</div>
+  </section>
+
+  <div id="cartBackdrop" class="drawer-backdrop" hidden></div>
+  <aside id="cartDrawer" class="cart-drawer" role="dialog" aria-modal="true" aria-label="Carrito de compras de demostración" hidden><div class="cart-head"><div><small>NIKE / DEMO</small><h2>TU CARRITO</h2></div><button id="cartClose" class="icon-button" type="button" aria-label="Cerrar carrito">×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-total"><div><span>SUBTOTAL ILUSTRATIVO</span><strong id="cartTotal">$0 MXN</strong></div><button id="checkoutDemo" type="button" class="button button-neon button-wide">FINALIZAR DEMO</button><small>Esta demostración no procesa pagos ni genera pedidos.</small></div></aside>
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <noscript><p class="noscript">Activa JavaScript para utilizar el catálogo, los retos y el asistente.</p></noscript>
+</body>
+</html>
